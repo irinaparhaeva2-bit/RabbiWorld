@@ -1,0 +1,1497 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Официальный сайт Minecraft-сервера RabbiWorld. IP: rabbiworld.mcshost.com — новости, сообщество в Discord и Telegram, правила и магазин.">
+<meta name="theme-color" content="#0a0604">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23ff984f'/%3E%3Cstop offset='1' stop-color='%23bd4c00'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%230a0604'/%3E%3Cpath d='M32 7 54 18v14c0 13-9 21-22 26C19 53 10 45 10 32V18L32 7Z' fill='url(%23g)' fill-opacity='.22' stroke='url(%23g)' stroke-width='3'/%3E%3Ctext x='32' y='39' text-anchor='middle' font-family='system-ui,sans-serif' font-weight='800' font-size='22' fill='%23ffffff'%3ERW%3C/text%3E%3C/svg%3E">
+<title>RabbiWorld — Сервер Minecraft</title>
+<style>
+.rank-tag{display:inline-flex;align-items:center;gap:6px;vertical-align:middle;line-height:1.35;font:600 12px/1.35 Onest,system-ui,sans-serif;letter-spacing:.01em;border-radius:11px;padding:6px 10px;color:hsl(var(--rh) var(--rs,90%) 78%);background:hsl(var(--rh) var(--rs,86%) 55% / .1);border:1px solid hsl(var(--rh) var(--rs,82%) 66% / .22);text-transform:none}
+.rank-tag svg{flex:none}
+html[data-theme=white] .rank-tag{color:hsl(var(--rh) var(--rs,85%) 27%);background:hsl(var(--rh) var(--rs,80%) 95%);border-color:hsl(var(--rh) var(--rs,62%) 82%)}
+.rt-gold{--rh:44}.rt-amber{--rh:26}.rt-coral{--rh:10}.rt-rose{--rh:347}.rt-jade{--rh:141}.rt-mint{--rh:164}.rt-cyan{--rh:188}.rt-iris{--rh:247}.rt-blue{--rh:224}.rt-purple{--rh:280}.rt-sky{--rh:208}.rt-ice{--rh:198;--rs:65%}.rt-lemon{--rh:58}.rt-gray{--rh:216;--rs:12%}
+.rt-ruby{--rh:350}.rt-scarlet{--rh:7}.rt-cherry{--rh:358}.rt-violet{--rh:265}.rt-orchid{--rh:288}.rt-lilac{--rh:274}.rt-amethyst{--rh:281}.rt-emerald{--rh:150}.rt-aqua{--rh:184}
+
+.rw-toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,16px);z-index:120;padding:12px 20px;border-radius:16px;background:rgba(20,16,14,.94);border:1px solid var(--bright,#ff984f);color:#fff;font:600 14px/1.35 Onest,system-ui,sans-serif;box-shadow:0 16px 40px rgba(0,0,0,.45);backdrop-filter:blur(12px);opacity:0;pointer-events:none;transition:opacity .22s,transform .22s}
+.rw-toast.show{opacity:1;transform:translate(-50%,0)}
+html[data-theme=white] .rw-toast{background:#172130;color:#fff;border-color:#394861}
+</style>
+<style>
+html[data-theme="black"]{--h:0;--sat:0%}
+html[data-theme="white"]{--h:0;--sat:0%}
+html[data-theme="slate"]{--h:221;--sat:19%}
+html[data-theme="brown"]{--h:24;--sat:35%}
+html[data-theme="red"]{--h:355}
+html[data-theme="orange"]{--h:25}
+html[data-theme="gold"]{--h:45}
+html[data-theme="lemon"]{--h:61}
+html[data-theme="lime"]{--h:89}
+html[data-theme="green"]{--h:127}
+html[data-theme="mint"]{--h:159}
+html[data-theme="cyan"]{--h:187}
+html[data-theme="blue"]{--h:213}
+html[data-theme="indigo"]{--h:241}
+html[data-theme="purple"]{--h:267}
+html[data-theme="pink"]{--h:326}
+html[data-theme]:not([data-theme="orange"]){
+--vg-0a0604-255:hsl(var(--h) var(--sat,43%) 2.7% / 1.000);
+--vg-ac4500-156:hsl(var(--h) var(--sat,92%) 33.7% / 0.612);
+--vg-dd600c-58:hsl(var(--h) var(--sat,90%) 45.7% / 0.227);
+--vg-de600c-58:hsl(var(--h) var(--sat,90%) 45.9% / 0.227);
+--vg-bf520a-76:hsl(var(--h) var(--sat,90%) 39.4% / 0.300);
+--vg-ff6600-48:hsl(var(--h) var(--sat,92%) 50.0% / 0.190);
+--vg-ff8533-255:hsl(var(--h) var(--sat,92%) 60.0% / 1.000);
+--vg-ff6600-51:hsl(var(--h) var(--sat,92%) 50.0% / 0.200);
+--vg-ff6600-0:hsl(var(--h) var(--sat,92%) 50.0% / 0.000);
+--vg-de600c-51:hsl(var(--h) var(--sat,90%) 45.9% / 0.200);
+--vg-ac4500-110:hsl(var(--h) var(--sat,92%) 33.7% / 0.431);
+--vg-dd600c-26:hsl(var(--h) var(--sat,90%) 45.7% / 0.102);
+--vg-de600c-28:hsl(var(--h) var(--sat,90%) 45.9% / 0.110);
+--vg-fa6c0d-38:hsl(var(--h) var(--sat,92%) 51.6% / 0.149);
+--vg-f26b11-1:hsl(var(--h) var(--sat,90%) 50.8% / 0.004);
+--vg-ac4500-94:hsl(var(--h) var(--sat,92%) 33.7% / 0.369);
+--vg-dd600c-16:hsl(var(--h) var(--sat,90%) 45.7% / 0.063);
+--vg-de600c-71:hsl(var(--h) var(--sat,90%) 45.9% / 0.280);
+--vg-401c08-240:hsl(var(--h) var(--sat,78%) 14.1% / 0.940);
+--vg-1e0d05-242:hsl(var(--h) var(--sat,71%) 6.9% / 0.950);
+--vg-0c0603-247:hsl(var(--h) var(--sat,60%) 2.9% / 0.970);
+--vg-ff6e0a-41:hsl(var(--h) var(--sat,92%) 52.0% / 0.160);
+--vg-a89a8e-255:hsl(var(--h) var(--sat,13%) 60.8% / 1.000);
+--vg-1e0d05-178:hsl(var(--h) var(--sat,71%) 6.9% / 0.700);
+--vg-ffb27a-255:hsl(var(--h) var(--sat,92%) 73.9% / 1.000);
+--vg-401c08-217:hsl(var(--h) var(--sat,78%) 14.1% / 0.850);
+--vg-060301-184:hsl(var(--h) var(--sat,71%) 1.4% / 0.720);
+--vg-401c08-245:hsl(var(--h) var(--sat,78%) 14.1% / 0.960);
+--vg-1a0c05-250:hsl(var(--h) var(--sat,68%) 6.1% / 0.980);
+--vg-0c0603-252:hsl(var(--h) var(--sat,60%) 2.9% / 0.990);
+--vg-ff6e0a-46:hsl(var(--h) var(--sat,92%) 52.0% / 0.180);
+--vg-0a0604-153:hsl(var(--h) var(--sat,43%) 2.7% / 0.600);
+--vg-0a0604-178:hsl(var(--h) var(--sat,43%) 2.7% / 0.700);
+--vg-de600c-255:hsl(var(--h) var(--sat,90%) 45.9% / 1.000);
+--vg-de600c-46:hsl(var(--h) var(--sat,90%) 45.9% / 0.180);
+--vg-de600c-89:hsl(var(--h) var(--sat,90%) 45.9% / 0.350);
+--bright:hsl(var(--h) var(--sat,95%) 73%);
+--solid:hsl(var(--h) var(--sat,87%) 56%);
+--wash:hsl(var(--h) var(--sat,92%) 52% / .24);
+--color-orange-200:hsl(var(--h) var(--sat,90%) 85%);
+--color-orange-400:var(--bright);
+--color-orange-500:var(--solid);
+--color-orange-800:hsl(var(--h) var(--sat,83%) 32%);
+--color-background:hsl(var(--h) var(--sat,38%) 4%);
+}
+html[data-theme]:not([data-theme="orange"]) body{
+ background-color:var(--color-background);
+}
+html[data-theme]:not([data-theme="orange"]) body::before{
+ background:radial-gradient(900px 520px at 50% -80px,var(--wash),transparent 70%),radial-gradient(760px 520px at 100% 100%,hsl(var(--h) var(--sat,92%) 52% / .14),transparent 70%);
+}
+html[data-theme]:not([data-theme="orange"]) {
+ & :is([class~="text-[#ff8533]"],[class~="text-[#ff9a4d]"],[class~="hover:text-[#ff9a4d]"]:hover){color:var(--bright)}
+ & [class~="marker:text-[#ff8533]"]::marker{color:var(--bright)}
+ & [class~="bg-[#ff8533]"]{background-color:var(--solid)}
+ & :is([class~="border-[#de600c3a]"],[class~="hover:border-[#de600c3a]"]:hover,[class~="open:border-[#de600c3a]"][open]){border-color:var(--wash)}
+ & :is([class~="hover:border-[#de600c66]"]:hover,[class~="focus:border-[#de600c]"]:focus){border-color:var(--solid);--tw-ring-color:var(--wash)}
+ & [class~="from-[#ac45009c]"]{--tw-gradient-from:hsl(var(--h) var(--sat,88%) 40% / .61)}
+ & [class~="to-[#dd600c3a]"]{--tw-gradient-to:var(--wash)}
+ & [class~="from-[#ff8533]"]{--tw-gradient-from:var(--bright)}
+ & [class~="to-[#ff8533]"]{--tw-gradient-to:var(--bright)}
+ & [class~="to-[#bd4c00]"]{--tw-gradient-to:hsl(var(--h) var(--sat,88%) 36%)}
+ & [class~="from-[#4a1f08]"]{background-image:linear-gradient(125deg,hsl(var(--h) var(--sat,80%) 16%),hsl(var(--h) var(--sat,72%) 33%),hsl(var(--h) var(--sat,75%) 9%))}
+ & polygon[fill^="rgba(255,110,10"]{fill:var(--wash)}
+ & [class~="from-[#ac4500]"]{background-image:linear-gradient(135deg,hsl(var(--h) var(--sat,85%) 32%),var(--solid));border-color:var(--color-background);box-shadow:0 0 30px var(--wash)}
+ & [class*="hover:shadow-"][class*="255,110,10"]:hover{box-shadow:0 0 32px var(--wash)}
+ & :is([class~="text-[#8d8176]"],[class~="text-[#cfc3b8]"]){color:hsl(var(--h) var(--sat,12%) 73%)}
+}
+#theme-picker{min-width:0;margin:0;padding:0;border:0;background:transparent;color:inherit;font:14px Onest,system-ui,sans-serif}
+#theme-picker legend{float:left;width:100%;font-weight:600;margin-bottom:16px;font-size:15px}
+.theme-options{clear:both;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.theme-options label{position:relative;display:grid;place-items:center;min-height:48px;border-radius:16px;cursor:pointer;border:1px solid rgba(255,255,255,.08);background:rgba(255,255,255,.03);transition:border-color .2s,background .2s}
+.theme-options label:hover{background:rgba(255,255,255,.08)}
+.theme-options input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;z-index:1}
+.theme-options span{width:30px;height:30px;display:grid;place-items:center;border-radius:50%;background:var(--sample);box-shadow:inset 0 0 0 1px #8888;transition:transform .15s}
+.theme-options label:hover span{transform:scale(1.09)}
+.theme-options input:checked+span{outline:2px solid currentColor;outline-offset:3px}
+.theme-options input:checked+span::after{content:"✓";font:bold 17px system-ui;color:#111}
+.theme-options input[value="black"]+span::after{color:white}
+.theme-options label:has(:focus-visible){outline:2px dashed currentColor}
+.theme-caption{margin-top:16px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;padding-top:14px;border-top:1px solid rgba(255,255,255,.08)}
+.theme-caption small{font-size:13px;color:#c7c7c7}
+html[data-theme]:not([data-theme="orange"]) {
+ & :is([class~="to-[#bd4c00]"],[class~="to-[#f8863a]"]){--tw-gradient-to:var(--bright)}
+ & [class~="to-red-800/30"]{--tw-gradient-to:var(--wash)}
+ & [class~="from-[#fa6c0d26]"]{--tw-gradient-from:var(--wash)}
+ & [class~="to-[#f26b1101]"]{--tw-gradient-to:transparent}
+}
+html[data-theme="black"]:root{
+ --color-background:#000;--bright:#eee;--solid:#aaa;--wash:#ffffff17;--color-orange-800:#242424;
+ & body::before,.bg-top,.glow{background:none}
+ & .vg-s{background:#0b0b0bf7}
+ & .vg-b{background:#121212;color:white}
+ & [class~="from-[#4a1f08]"]{background:linear-gradient(130deg,#090909,#323232,#101010)}
+}
+html[data-theme="white"]:root{
+ color-scheme:light!important;
+ --color-background:#fff;--color-foreground:#17191e;--color-muted-foreground:#515865;
+ --color-primary:#20242d;--color-accent:#222;--bright:#273449;--solid:#394861;--wash:#28364c16;
+ --color-orange-200:#273449;--color-orange-400:#394861;--color-orange-500:#394861;--color-orange-800:#aeb8c7;
+ --muted:#525b66;--muted-fg:#525b66;--line:#d7dce2;--glass:#f6f7fa;--vg-ff8533-255:#334155;
+ & body{color:#17191e;background:#fff}
+ & body::before{background:linear-gradient(#f2f4f8,transparent 420px)}
+ & :is(.glow,.bg-top){background:none}
+ & :is([class~="text-white"],[class~="text-white/90"],[class~="text-zinc-300"],[class*="text-[#"],.lead,.lead span,.panel .txt,.mini .d,.last,.tab,.cta,.card,.buy){color:#303947}
+ & :is([class*="text-red-"],[class~="text-[#fb7e7e]"],.vg-err){color:#a41632}
+ & :is([class~="bg-white/5"],[class~="bg-white/3"],[class~="bg-white/10"],[class~="bg-gray-800/30"],.panel,.mini,.card){background:#f7f8fb}
+ & :is([class*="border-white/"],[class~="border-[#6E6E6E23]"],[class~="border-[#77777750]"],[class*="divide-white/"]>*,.card,.mini,.panel){border-color:#cdd3dc}
+ & :is([class*="hover:bg-white/"]:hover,[class*="hover:bg-white/"]:focus-visible){background-color:#e8ecf1}
+ & :is(.bg-clip-text,.hero h1,.panel h2,.ban-pill span,.vg-brand,.vg-h){background-image:none;color:#1c2534;-webkit-text-fill-color:currentColor}
+ & :is(h2.big.red,.ban-pill span){color:#a41632}
+ & [class~="from-[#ac45009c]"]{--tw-gradient-from:#dae0e9;--tw-gradient-to:#edf0f5}
+ & [class~="from-[#4a1f08]"]{background:linear-gradient(130deg,#dce2ec,#b2bdcc,#e7ebf1)}
+ & :is([class~="from-[#ac4500]"],[class~="bg-black/60"],[class~="bg-zinc-900"],[class~="bg-[#ff8533]"],.vg-av,.vg-sub){background:#344256;color:#fff}
+ & :is(.vg-s,.vg-card,.vg-b){background:#fff;color:#20242d;border-color:#cdd3dc;box-shadow:0 12px 40px #18283a24}
+ & :is(.vg-i,.vg-tab,.vg-x,.vg-nm,.vg-out,.vg-forgot,.vg-login,.vg-err.ok,.vg-fld svg){color:#374151}
+ & :is(.vg-i.on,.vg-tab.on,.vg-login,.vg-i:hover,.vg-me:hover,.vg-out:hover,.vg-tabs,.vg-me,.vg-line,.vg-b:hover){background:#e8ecf2;color:#151c27}
+ & :is(input:not([type=radio]),textarea,select){background:#fff;color:#1a2535;border-color:#afb8c6}
+ & :is(input,textarea)::placeholder{color:#606a78}
+ & .theme-options label{border-color:#cdd3dc;background:#f5f7fb}
+ & .theme-caption{border-color:#cdd3dc}
+ & .theme-caption small{color:#505b6b}
+ & .rw-banner{color:#fff}
+ & .rw-banner p{color:#d6dde8!important}
+ & .rw-banner h4{color:#fff;-webkit-text-fill-color:#fff!important}
+}
+</style>
+<script>
+(function(){
+ const root=document.documentElement;
+ const colors=['black','white','slate','brown','red','orange','gold','lemon','lime','green','mint','cyan','blue','indigo','purple','pink'];
+ function apply(value){
+   root.dataset.theme=colors.includes(value)?value:'orange';
+   try{localStorage.setItem('rw.color',root.dataset.theme)}catch{}
+ }
+ try{apply(localStorage.getItem('rw.color'))}catch{apply('orange')}
+ window.rwTheme=function(value){
+   if(value)apply(value);
+   const current=root.dataset.theme;
+   const box=document.getElementById('theme-picker');
+   if(!box)return current;
+   const radio=box.querySelector('[value="'+current+'"]');
+   if(radio){
+     radio.checked=true;
+     const nameEl=box.querySelector('#theme-name');
+     if(nameEl)nameEl.textContent=radio.getAttribute('aria-label');
+   }
+   return current;
+ };
+})();
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Unbounded:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.11"></script>
+<style type="text/tailwindcss">
+@theme {
+  --font-sans: "Onest", "Segoe UI", system-ui, sans-serif;
+  --font-unbounded: "Unbounded", "Segoe UI", system-ui, sans-serif;
+  --font-future: "Unbounded", "Segoe UI", system-ui, sans-serif;
+  --color-background: #0a0604;
+  --color-foreground: #fafafa;
+  --color-muted-foreground: #9a9a9a;
+  --color-accent: #ffffff;
+  --color-primary: #ffffff;
+}
+html { color-scheme: dark; scroll-behavior: smooth; }
+[data-ov] { opacity: 0; transform: translateY(6px); transition: opacity .3s, transform .3s; }
+:hover > [data-ov] { opacity: 1; transform: none; }
+body { background: #0a0604; color: #fff; font-family: "Onest", system-ui, sans-serif; }
+body::before { content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
+  background: radial-gradient(900px 520px at 50% -80px, rgba(255,110,10,.30), transparent 70%), radial-gradient(760px 520px at 100% 100%, rgba(255,80,0,.14), transparent 70%); }
+</style>
+</head>
+<body id="top" class="antialiased dark">
+<main class="overflow-x-hidden relative min-h-screen font-sans">
+<style>
+.vh{--accent:var(--bright,#ff984f);--edge:#ffffff24;--pane:#ffffff08;--ink:#191411;max-width:1392px;margin:auto;padding:clamp(96px,10vw,155px) clamp(22px,6vw,78px) 24px}
+html[data-theme=white] .vh{--edge:#26324230;--pane:#f5f7fb;--ink:white}
+.vh-intro,.vh-links,.vh-monitor header,.vh-news header,.vh-links a,.vh-links button{display:flex;align-items:center;gap:12px}
+.vh-intro{justify-content:space-between;gap:40px}
+.vh h1,.vh h2,.vh h3,.vh-monitor strong{font-family:Unbounded,system-ui,sans-serif;font-weight:600;line-height:1.24}
+.vh-kicker{display:flex;align-items:center;gap:10px;font-size:12px;font-weight:600;letter-spacing:.15em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+.vh .vh-kicker svg{width:24px;height:24px;stroke-width:1.5}
+.vh h1{font-size:clamp(28px,min(6vw,84px),84px);font-weight:800;letter-spacing:-.055em;line-height:1.1}
+.vh h1 span{color:var(--accent)}
+.vh p{opacity:.74;line-height:1.55}
+.vh-intro p{max-width:54ch;margin:18px 0 28px;font-size:clamp(16px,1.4vw,20px);text-wrap:pretty}
+@media(max-width:940px){.vh h1{font-size:clamp(28px,11vw,74px)}.vh-kicker{font-size:11px}}
+.vh svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.vh a,.vh-links button{color:inherit;text-decoration:none;transition:transform .2s,border-color .2s,background .2s}
+.vh-links{flex-wrap:wrap}
+.vh-links a,.vh-links button,.vh-monitor,.vh-news a{border:1px solid var(--edge);background:var(--pane);border-radius:22px}
+.vh-links a,.vh-links button{border-radius:14px;font-weight:600;padding:13px 20px;gap:9px;font-size:15px;cursor:pointer;font-family:inherit}
+.vh-links a:first-child{color:var(--ink);background:var(--accent);border-color:transparent}
+.vh a:is(:hover,:focus-visible),.vh-links button:is(:hover,:focus-visible){transform:translateY(-3px);border-color:var(--accent)}
+.vh-monitor{flex:0 0 320px;padding:26px;background:radial-gradient(ellipse at top right,var(--wash,#ff88331c),transparent 80%),var(--pane)}
+.vh-monitor header{font-weight:600}
+.vh-monitor header:before{content:"";width:9px;height:9px;background:var(--signal,#aaa);border-radius:50%;box-shadow:0 0 0 5px color-mix(in srgb,var(--signal,#aaa) 15%,transparent)}
+.vh-monitor[data-state=online]{--signal:#39d98a}
+.vh-monitor[data-state=offline]{--signal:#ff6b7a}
+.vh-monitor[data-state=unknown]{--signal:#e2aa54}
+.vh-monitor strong{display:block;margin:20px 0;font-size:21px;font-variant-numeric:tabular-nums}
+.vh-monitor-ip{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;background:none;border:0;padding:15px 0 0;border-top:1px solid var(--edge);color:inherit;cursor:pointer;font:inherit;text-align:left;transition:color .2s}
+.vh-monitor-ip:hover{color:var(--accent)}
+.vh-monitor-ip small{display:block;font-size:15px;user-select:all}
+.vh-monitor-ip span{font-size:12px;opacity:.65;font-weight:600;text-transform:uppercase;letter-spacing:.08em}
+.vh h2{font-size:clamp(23px,2vw,30px);margin:clamp(52px,6vw,90px) 0 24px}
+.vh-news{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.vh-news a{--tint:var(--accent);position:relative;overflow:hidden;padding:clamp(20px,2.1vw,30px);background:radial-gradient(ellipse at 0 0,color-mix(in srgb,var(--tint) 14%,transparent),transparent 72%),var(--pane)}
+.vh-news a:nth-child(2){--tint:#65cafa}
+.vh-news a:nth-child(3){--tint:#c19aff}
+.vh-news header{justify-content:space-between}
+.vh-news header svg:first-child{box-sizing:border-box;width:48px;height:48px;padding:11px;border-radius:15px;background:var(--tint);color:#17131e}
+.vh-news a:first-child header svg:first-child{color:var(--ink)}
+.vh-news h3{margin:23px 0 10px;font-size:clamp(16px,1.37vw,20px)}
+.vh-news p{font-size:16px}
+@media(max-width:940px){.vh-intro{flex-direction:column;align-items:stretch;gap:28px}.vh-monitor{flex:auto;display:flex;align-items:center;gap:18px;flex-wrap:wrap;padding:20px}.vh-monitor strong{margin:0}.vh-monitor-ip{border:0;padding:0;margin-left:auto;width:auto}.vh-news{grid-template-columns:1fr}.vh-news h3{margin-top:16px}}
+@media(max-width:560px){.vh-links{gap:7px}.vh-links a,.vh-links button{padding:12px 10px;font-size:14px;gap:6px;flex:1 1 45%;justify-content:center}.vh-links svg{width:16px}.vh-monitor{gap:12px;justify-content:space-between}.vh-monitor strong{font-size:16px}.vh-monitor-ip{width:100%;margin-left:0}}
+@media(prefers-reduced-motion:reduce){.vh a,.vh-links button{transition:none}}
+.vg-feature{
+ --tile-color:var(--bright,#ff984f);
+ --tile-shadow:hsl(var(--h,25) var(--sat,92%) 12% / .36);
+ border:1px solid color-mix(in srgb,var(--tile-color) 14%,transparent);
+ background:linear-gradient(140deg,var(--wash,#fa6c0d26),transparent 90%);
+ transition:border-color .2s ease,transform .2s ease;
+}
+.vg-feature:hover{border-color:color-mix(in srgb,var(--tile-color) 38%,transparent);transform:translateY(-2px)}
+.vg-feature>p{color:color-mix(in srgb,currentColor 68%,transparent)}
+.vg-feature-icon{display:inline-grid;place-items:center;flex:none;width:48px;height:48px;border-radius:15px;background:var(--tile-color);color:#17131e}
+.vg-feature-icon svg{width:26px;height:26px}
+html[data-theme=white] .vg-feature-icon{color:white}
+html[data-theme=white] .vg-feature>p{color:#46566c}
+@media(max-width:1100px){.vg-feature-icon+p{font-size:clamp(18px,2.2vw,24px);line-height:1.2;overflow-wrap:anywhere}}
+@media(max-width:480px){.vg-feature-icon{width:42px;height:42px;border-radius:13px}.vg-feature>p{font-size:16px;line-height:1.5}}
+
+.rw-banner{
+ position:relative;
+ overflow:hidden;
+ background:
+   radial-gradient(620px circle at 90% 15%, color-mix(in srgb, var(--bright, #ff8533) 26%, transparent), transparent 65%),
+   radial-gradient(520px circle at 10% 95%, color-mix(in srgb, var(--solid, #de600c) 24%, transparent), transparent 65%),
+   linear-gradient(135deg, rgba(255,255,255,.06), rgba(255,255,255,.02));
+}
+.rw-banner::before{
+ content:"";
+ position:absolute;
+ inset:0;
+ pointer-events:none;
+ opacity:.16;
+ background-image:radial-gradient(rgba(255,255,255,.45) 1px, transparent 1px);
+ background-size:24px 24px;
+ mask-image:linear-gradient(to bottom, rgba(0,0,0,.8), transparent);
+}
+.rw-banner-alt{
+ background:
+   radial-gradient(620px circle at 15% 20%, color-mix(in srgb, #65cafa 22%, transparent), transparent 65%),
+   radial-gradient(520px circle at 90% 90%, color-mix(in srgb, var(--bright, #ff8533) 24%, transparent), transparent 65%),
+   linear-gradient(135deg, rgba(255,255,255,.06), rgba(255,255,255,.02));
+}
+
+.rw-footer{border-top:1px solid rgba(255,255,255,.09);padding:34px 20px;margin-top:24px}
+html[data-theme=white] .rw-footer{border-color:#cdd3dc}
+.rw-footer-in{max-width:1180px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;font-size:14px;opacity:.78}
+.rw-footer-links{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.rw-footer-links a,.rw-footer-links button{color:inherit;text-decoration:none;background:none;border:0;font:inherit;cursor:pointer;transition:color .2s}
+.rw-footer-links a:hover,.rw-footer-links button:hover{color:var(--bright,#ff984f)}
+</style>
+
+<div class="vh">
+  <section class="vh-intro">
+    <div>
+      <div class="vh-kicker">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 22 7.5 12 13 2 7.5Z" fill="currentColor" fill-opacity=".32"/><path d="M2 7.5V17L12 22.5 22 17V7.5M12 13v9.5M7 10.25v4L2 11.5M17 10.25v4l5-2.75"/></svg>
+        Сервер Minecraft
+      </div>
+      <h1>Rabbi<span>World</span></h1>
+      <p>Находите напарников в Discord, следите за новостями и обновлениями в Telegram, приобретайте привилегии на сайте и играйте на сервере RabbiWorld.</p>
+      <nav class="vh-links" aria-label="Быстрые ссылки">
+        <a href="https://rabiworld.cdonate.ru/" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3.6 9h16.8M3.6 15h16.8M12 3a14 14 0 0 0 0 18M12 3a14 14 0 0 1 0 18"/></svg>
+          Сайт сервера
+        </a>
+        <a href="https://discord.gg/su6PYTrmjQ" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14q2 0 2 2v10q0 2-2 2H9l-6 4V6q0-2 2-2Z M8 9h8M8 13h5"/></svg>
+          Discord
+        </a>
+        <a href="https://t.me/RabbiWorld" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 4 3 11l6 2 2 6 3-4 5 3zM9 13l12-9"/></svg>
+          Telegram
+        </a>
+        <button type="button" data-copy-ip>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+          <span>Скопировать IP</span>
+        </button>
+      </nav>
+    </div>
+
+    <aside class="vh-monitor" id="rw-server" data-state="unknown">
+      <header>Онлайн сервера</header>
+      <strong role="status">Проверка…</strong>
+      <button type="button" class="vh-monitor-ip" data-copy-ip title="Нажмите, чтобы скопировать IP">
+        <small>rabbiworld.mcshost.com</small>
+        <span>Копировать</span>
+      </button>
+    </aside>
+  </section>
+
+  <section id="news" aria-labelledby="vh-title">
+    <h2 id="vh-title">Главное проекта</h2>
+    <div class="vh-news">
+      <a href="#media" data-open-apply="media">
+        <header>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 22 7.5 12 13 2 7.5Z" fill="currentColor" fill-opacity=".32"/><path d="M2 7.5V17L12 22.5 22 17V7.5M12 13v9.5M7 10.25v4L2 11.5M17 10.25v4l5-2.75"/></svg>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg>
+        </header>
+        <h3>Заявки на Медиа / YouTube</h3>
+        <p>Снимаете видео о RabbiWorld? Посмотрите требования для YouTube и TikTok и подайте заявку на форуме.</p>
+      </a>
+      <a href="#tech" data-open-apply="tech">
+        <header>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5a5.5 5.5 0 0 1-5.5-5.5v-3a5.5 5.5 0 0 1 11 0v3a5.5 5.5 0 0 1-5.5 5.5Z"/><path d="M9.3 7.3a2.8 2.8 0 0 1 5.4 0M12 20.5v-11"/><path d="M6.5 11H3M6.5 15H3.5M17.5 11H21M17.5 15h3M8.5 3l1.2 2.4M15.5 3l-1.2 2.4"/></svg>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg>
+        </header>
+        <h3>Технический раздел</h3>
+        <p>Нашли ошибку на сервере? Опишите, как её повторить, и приложите скриншот или видео.</p>
+      </a>
+      <a href="#theme" data-open-theme>
+        <header>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18c5 0-2-6 4-6s7-12-4-12Z"/><path stroke-width="2.5" d="M7 12h.1M10 8h.1M15 8h.1"/></svg>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg>
+        </header>
+        <h3>16 тем и своя аватарка</h3>
+        <p>Настройте оформление сайта в профиле. Выберите любимый цвет и загрузите свою аватарку.</p>
+      </a>
+    </div>
+  </section>
+</div>
+
+<script>
+(() => {
+  const SERVER_IP = 'rabbiworld.mcshost.com';
+  const panel = document.getElementById('rw-server');
+  const label = panel.querySelector('strong');
+  let timer, busy = false;
+
+  function pluralPlayers(n) {
+    const mod10 = n % 10;
+    const mod100 = n % 100;
+    if (mod10 === 1 && mod100 !== 11) return n + ' игрок';
+    if (mod10 >= 2 && mod10 <= 4 && (mod100 < 12 || mod100 > 14)) return n + ' игрока';
+    return n + ' игроков';
+  }
+
+  function show(state, text) {
+    panel.dataset.state = state;
+    if (label.textContent !== text) label.textContent = text;
+  }
+
+  async function fetchStatus() {
+    const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(), 5500);
+    try {
+      const res = await fetch('https://api.mcstatus.io/v2/status/java/' + encodeURIComponent(SERVER_IP), {
+        cache: 'no-store',
+        signal: controller.signal
+      });
+      if (!res.ok) throw new Error();
+      const data = await res.json();
+      if (data && data.online && data.players && Number.isFinite(data.players.online)) {
+        const max = Number.isFinite(data.players.max) ? ' / ' + data.players.max : '';
+        show('online', pluralPlayers(data.players.online) + max);
+        return;
+      }
+      if (data && data.online === false) {
+        show('offline', 'Сервер офлайн');
+        return;
+      }
+      throw new Error();
+    } catch {
+      try {
+        const res2 = await fetch('https://api.mcsrvstat.us/2/' + encodeURIComponent(SERVER_IP), {
+          cache: 'no-store',
+          signal: controller.signal
+        });
+        if (!res2.ok) throw new Error();
+        const data2 = await res2.json();
+        if (data2 && data2.online && data2.players && Number.isFinite(data2.players.online)) {
+          const max = Number.isFinite(data2.players.max) ? ' / ' + data2.players.max : '';
+          show('online', pluralPlayers(data2.players.online) + max);
+          return;
+        }
+        if (data2 && data2.online === false) {
+          show('offline', 'Сервер офлайн');
+          return;
+        }
+      } catch {}
+      show('unknown', 'Нет данных');
+    } finally {
+      clearTimeout(timeout);
+    }
+  }
+
+  async function refresh() {
+    clearTimeout(timer);
+    if (document.hidden || busy) return;
+    busy = true;
+    try {
+      await fetchStatus();
+    } finally {
+      busy = false;
+      if (!document.hidden) timer = setTimeout(refresh, panel.dataset.state === 'online' ? 20000 : 30000);
+    }
+  }
+
+  refresh();
+  document.addEventListener('visibilitychange', refresh);
+  window.addEventListener('pageshow', e => { if (e.persisted) refresh(); });
+
+  let toastTimer;
+  window.rwToast = function(text) {
+    const el = document.getElementById('rw-toast');
+    if (!el) return;
+    el.textContent = text;
+    el.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => el.classList.remove('show'), 2400);
+  };
+
+  // Копирует текст в буфер обмена; возвращает true, если получилось
+  window.rwCopy = async function(text) {
+    try {
+      await navigator.clipboard.writeText(text);
+      return true;
+    } catch {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.cssText = 'position:fixed;opacity:0';
+      document.body.appendChild(ta);
+      ta.select();
+      let ok = false;
+      try { ok = document.execCommand('copy'); } catch {}
+      ta.remove();
+      return ok;
+    }
+  };
+
+  async function copyIp() {
+    if (await window.rwCopy(SERVER_IP)) window.rwToast('IP скопирован: ' + SERVER_IP);
+    else window.rwToast('IP сервера: ' + SERVER_IP);
+  }
+
+  document.querySelectorAll('[data-copy-ip]').forEach(btn => btn.addEventListener('click', copyIp));
+})();
+</script>
+
+<section id="features" class="flex justify-center relative mt-16 md:mt-24">
+  <div class="flex flex-col items-start relative w-[95%] md:w-[80%] mx-auto md:my-24 my-10">
+    <div class="md:text-5xl text-3xl font-future relative text-center">
+      <h2 class="font-unbounded">Что вы сможете сделать используя</h2>
+      <h2 class="md:text-5xl md:mt-2 font-future bg-linear-to-r from-[#ff8533] to-[#bd4c00] text-transparent bg-clip-text font-medium font-unbounded py-1">наш функционал</h2>
+      <div class="mt-15 grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div class="vg-feature flex flex-col items-start gap-3 p-6 rounded-3xl text-left">
+          <div class="flex flex-row items-center gap-4">
+            <span class="vg-feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5M12 12v10M7.5 4.5l9 5V13"/></svg>
+            </span>
+            <p class="font-sans text-2xl md:text-3xl font-bold">Быстро подключиться к серверу</p>
+          </div>
+          <p class="text-lg md:text-xl font-sans font-medium">Скопируйте IP-адрес <strong>rabbiworld.mcshost.com</strong> в один клик, добавьте сервер в список серверов Minecraft и начинайте играть вместе с комьюнити RabbiWorld.</p>
+          <button type="button" data-copy-ip class="mt-2 inline-flex items-center gap-2 rounded-full border border-[#de600c3a] bg-linear-to-r from-[#ac45009c] to-[#dd600c3a] px-5 py-2.5 text-sm font-semibold text-white cursor-pointer transition hover:opacity-90">
+            Скопировать rabbiworld.mcshost.com
+          </button>
+        </div>
+
+        <div class="vg-feature flex flex-col items-start gap-3 p-6 rounded-3xl text-left">
+          <div class="flex flex-row items-center gap-4">
+            <span class="vg-feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M15.5 4 7 8H4a2 2 0 0 0-2 2v3a2 2 0 0 0 2 2h3l8.5 4zM7 8v7m-3 0 1.5 6H9l-1.5-5.7M19 11.5h3m-3-4 2-2m-2 10 2 2"/></svg>
+            </span>
+            <p class="font-sans text-2xl md:text-3xl font-bold">Получать свежие новости</p>
+          </div>
+          <p class="text-lg md:text-xl font-sans font-medium">Все важные анонсы, вайпы, обновления правил и события проекта публикуются в нашем Telegram-канале и Discord-сообществе — оставайтесь на связи!</p>
+          <a href="https://t.me/RabbiWorld" target="_blank" rel="noopener noreferrer" class="mt-2 inline-flex items-center gap-2 rounded-full border border-[#de600c3a] bg-linear-to-r from-[#ac45009c] to-[#dd600c3a] px-5 py-2.5 text-sm font-semibold text-white no-underline transition hover:opacity-90">
+            Открыть Telegram-канал
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="community" class="flex justify-center relative mt-8 mb-24 md:mb-32">
+  <div class="w-[95%] md:w-[80%] mx-auto">
+    <h2 class="font-unbounded text-center text-3xl md:text-5xl leading-tight text-white">Присоединяйтесь к <span class="text-transparent bg-clip-text bg-linear-to-r from-[#ff8533] to-[#bd4c00]">RabbiWorld</span></h2>
+    <p class="mt-4 mx-auto max-w-2xl text-center text-base md:text-lg text-[#a8a8a8]">Новости проекта, обновления, общение и помощь от команды: выберите, где вам удобнее.</p>
+
+    <div class="mt-10 grid grid-cols-1 md:grid-cols-2 gap-6">
+      <a href="https://discord.gg/su6PYTrmjQ" target="_blank" rel="noopener noreferrer" class="group relative overflow-hidden flex flex-col gap-5 rounded-3xl border border-[#6E6E6E23] bg-linear-to-br from-orange-500/10 via-white/3 to-transparent backdrop-blur-md p-6 sm:p-8 transition-all duration-300 hover:-translate-y-1 hover:border-[#de600c66] hover:shadow-[0_0_44px_rgba(255,110,10,0.20)]">
+        <div class="pointer-events-none absolute -top-20 -right-16 size-56 rounded-full bg-orange-500/20 blur-3xl opacity-60 transition-opacity duration-300 group-hover:opacity-100"></div>
+        <div class="relative flex items-center gap-4">
+          <span class="flex size-14 shrink-0 items-center justify-center rounded-2xl border border-[#de600c3a] bg-linear-to-br from-[#ac45009c] to-[#dd600c3a] text-white">
+            <svg viewBox="0 0 24 24" class="size-7" fill="currentColor" aria-hidden="true"><path d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.2.5a18 18 0 0 0-6.4 0L8.6 3A19.8 19.8 0 0 0 3.7 4.4C.6 9.1-.3 13.6.1 18.1a20 20 0 0 0 6.1 3.1l1.3-2.1c-.7-.3-1.4-.6-2-1l.5-.4a14.2 14.2 0 0 0 12 0l.5.4c-.6.4-1.3.7-2 1l1.3 2.1a20 20 0 0 0 6.1-3.1c.5-5.2-.8-9.7-3.6-13.7z"/><ellipse cx="8.5" cy="13" rx="2" ry="2.3" fill="#0a0604"/><ellipse cx="15.5" cy="13" rx="2" ry="2.3" fill="#0a0604"/></svg>
+          </span>
+          <div class="min-w-0">
+            <h3 class="font-unbounded text-xl sm:text-2xl font-semibold text-white">Discord-сервер</h3>
+          </div>
+        </div>
+        <p class="relative text-[15px] sm:text-base leading-relaxed text-[#bdbdbd]">Общение с игроками, поддержка, тикеты на обжалование наказаний и актуальные объявления проекта RabbiWorld.</p>
+        <span class="relative mt-auto inline-flex items-center gap-2 self-start rounded-full border border-[#de600c3a] bg-linear-to-r from-[#ac45009c] to-[#dd600c3a] px-5 py-2.5 text-sm font-medium text-white">Перейти в Discord <svg viewBox="0 0 24 24" class="size-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+
+      <a href="https://t.me/RabbiWorld" target="_blank" rel="noopener noreferrer" class="group relative overflow-hidden flex flex-col gap-5 rounded-3xl border border-[#6E6E6E23] bg-linear-to-br from-orange-500/10 via-white/3 to-transparent backdrop-blur-md p-6 sm:p-8 transition-all duration-300 hover:-translate-y-1 hover:border-[#de600c66] hover:shadow-[0_0_44px_rgba(255,110,10,0.20)]">
+        <div class="pointer-events-none absolute -top-20 -right-16 size-56 rounded-full bg-orange-500/20 blur-3xl opacity-60 transition-opacity duration-300 group-hover:opacity-100"></div>
+        <div class="relative flex items-center gap-4">
+          <span class="flex size-14 shrink-0 items-center justify-center rounded-2xl border border-[#de600c3a] bg-linear-to-br from-[#ac45009c] to-[#dd600c3a] text-white">
+            <svg viewBox="0 0 24 24" class="size-7" fill="currentColor" aria-hidden="true"><path d="M21.4 3.2 2.6 10.5c-.8.3-.8 1.2 0 1.4l4.7 1.5 1.8 5.5c.2.6.9.8 1.4.4l2.6-2.2 4.5 3.3c.6.4 1.4.1 1.6-.6L22.9 4.5c.2-.9-.6-1.6-1.5-1.3z"/><path d="M8.6 13.2l9.8-6.2-7.6 7.5-.3 3.7z" fill="#0a0604"/></svg>
+          </span>
+          <div class="min-w-0">
+            <h3 class="font-unbounded text-xl sm:text-2xl font-semibold text-white">Telegram-канал</h3>
+          </div>
+        </div>
+        <p class="relative text-[15px] sm:text-base leading-relaxed text-[#bdbdbd]">Первыми узнавайте о новостях, обновлениях, ивентах и акциях на сервере RabbiWorld.</p>
+        <span class="relative mt-auto inline-flex items-center gap-2 self-start rounded-full border border-[#de600c3a] bg-linear-to-r from-[#ac45009c] to-[#dd600c3a] px-5 py-2.5 text-sm font-medium text-white">Подписаться <svg viewBox="0 0 24 24" class="size-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<div class="absolute top-[1300px] w-[1194px] h-[999px] bg-[radial-gradient(ellipse_36.73%_42.07%_at_0.00%_52.95%,rgba(255,102,0,0.19)_0%,rgba(115,115,115,0)_100%)] pointer-events-none opacity-50"></div>
+<div class="absolute right-0 rotate-180 top-[1200px] w-[1194px] h-[999px] bg-[radial-gradient(ellipse_36.73%_42.07%_at_0.00%_52.95%,rgba(255,102,0,0.19)_0%,rgba(115,115,115,0)_100%)] pointer-events-none opacity-50"></div>
+
+<section class="w-full flex flex-col gap-12 items-center mt-16 mb-28 px-4">
+  <a href="https://rabiworld.cdonate.ru/" target="_blank" rel="noopener noreferrer" class="rw-banner min-h-[380px] md:min-h-[440px] w-full md:w-[95%] px-6 md:px-12 py-8 relative flex flex-col justify-between rounded-[44px] md:rounded-[60px] border border-[#77777750] cursor-pointer no-underline transition-transform duration-300 hover:-translate-y-1">
+    <div class="relative flex flex-col md:flex-row items-center justify-between gap-6">
+      <div class="flex flex-col items-start text-center md:text-left">
+        <h4 class="font-future font-extrabold text-3xl md:text-[54px] leading-tight bg-linear-to-br from-[#FFFFFF] to-[#ff8533] bg-clip-text text-transparent font-unbounded">Сайт и магазин</h4>
+        <p class="font-sans text-lg md:text-2xl max-w-[960px] text-start font-medium text-[#BEBEBE] mt-3">Официальный сайт сервера RabbiWorld: донат-привилегии, внутриигровые товары, описание возможностей и быстрая поддержка.</p>
+      </div>
+      <svg xmlns="http://www.w3.org/2000/svg" width="84" height="84" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="hidden md:block shrink-0" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg>
+    </div>
+    <div class="relative flex flex-wrap items-start gap-3 mt-6 md:mt-0">
+      <div class="backdrop-blur-xs rounded-full border border-[#6E6E6E23] bg-white/3 flex flex-row items-center gap-3 px-4 py-1.5"><p class="font-future text-[13px] md:text-[14px] font-medium bg-linear-to-r from-[#FFFFFF] to-[#f8863a] bg-clip-text text-transparent font-unbounded">rabiworld.cdonate.ru</p></div>
+      <div class="backdrop-blur-xs rounded-full border border-[#6E6E6E23] bg-white/3 flex flex-row items-center gap-3 px-4 py-1.5"><p class="font-future text-[13px] md:text-[14px] font-medium bg-linear-to-r from-[#FFFFFF] to-[#f8863a] bg-clip-text text-transparent font-unbounded">Привилегии</p></div>
+      <div class="backdrop-blur-xs rounded-full border border-[#6E6E6E23] bg-white/3 flex flex-row items-center gap-3 px-4 py-1.5"><p class="font-future text-[13px] md:text-[14px] font-medium bg-linear-to-r from-[#FFFFFF] to-[#f8863a] bg-clip-text text-transparent font-unbounded">Кейсы</p></div>
+      <div class="backdrop-blur-xs rounded-full border border-[#6E6E6E23] bg-white/3 flex flex-row items-center gap-3 px-4 py-1.5"><p class="font-future text-[13px] md:text-[14px] font-medium bg-linear-to-r from-[#FFFFFF] to-[#f8863a] bg-clip-text text-transparent font-unbounded">Поддержка</p></div>
+    </div>
+  </a>
+
+  <a href="https://rabiworld.cdonate.ru/rulesrw" target="_blank" rel="noopener noreferrer" class="rw-banner rw-banner-alt min-h-[380px] md:min-h-[440px] w-full md:w-[95%] px-6 md:px-12 py-8 relative flex flex-col justify-between rounded-[44px] md:rounded-[60px] border border-[#77777750] cursor-pointer no-underline transition-transform duration-300 hover:-translate-y-1">
+    <div class="relative flex flex-col md:flex-row items-center justify-between gap-6">
+      <div class="flex flex-col items-start text-center md:text-left">
+        <h4 class="font-future font-extrabold text-3xl md:text-[54px] leading-tight bg-linear-to-br from-[#FFFFFF] to-[#ff8533] bg-clip-text text-transparent font-unbounded">Правила сервера</h4>
+        <p class="font-sans text-lg md:text-2xl max-w-[960px] text-start font-medium text-[#BEBEBE] mt-3">Ознакомьтесь с правилами сервера RabbiWorld: поведение в чате, честная игра, использование модов и уважение к игрокам.</p>
+      </div>
+      <svg xmlns="http://www.w3.org/2000/svg" width="84" height="84" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="hidden md:block shrink-0" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg>
+    </div>
+    <div class="relative flex flex-wrap items-start gap-3 mt-6 md:mt-0">
+      <div class="backdrop-blur-xs rounded-full border border-[#6E6E6E23] bg-white/3 flex flex-row items-center gap-3 px-4 py-1.5"><p class="font-future text-[13px] md:text-[14px] font-medium bg-linear-to-r from-[#FFFFFF] to-[#f8863a] bg-clip-text text-transparent font-unbounded">Общие положения</p></div>
+      <div class="backdrop-blur-xs rounded-full border border-[#6E6E6E23] bg-white/3 flex flex-row items-center gap-3 px-4 py-1.5"><p class="font-future text-[13px] md:text-[14px] font-medium bg-linear-to-r from-[#FFFFFF] to-[#f8863a] bg-clip-text text-transparent font-unbounded">Чат</p></div>
+      <div class="backdrop-blur-xs rounded-full border border-[#6E6E6E23] bg-white/3 flex flex-row items-center gap-3 px-4 py-1.5"><p class="font-future text-[13px] md:text-[14px] font-medium bg-linear-to-r from-[#FFFFFF] to-[#f8863a] bg-clip-text text-transparent font-unbounded">Читы и моды</p></div>
+      <div class="backdrop-blur-xs rounded-full border border-[#6E6E6E23] bg-white/3 flex flex-row items-center gap-3 px-4 py-1.5"><p class="font-future text-[13px] md:text-[14px] font-medium bg-linear-to-r from-[#FFFFFF] to-[#f8863a] bg-clip-text text-transparent font-unbounded">Честная игра</p></div>
+    </div>
+  </a>
+</section>
+
+<footer class="rw-footer">
+  <div class="rw-footer-in">
+    <div><strong>RabbiWorld</strong> · <span data-copy-ip style="cursor:pointer" title="Скопировать IP">rabbiworld.mcshost.com</span></div>
+    <div class="rw-footer-links">
+      <a href="https://rabiworld.cdonate.ru/" target="_blank" rel="noopener noreferrer">Сайт сервера</a>
+      <a href="https://discord.gg/su6PYTrmjQ" target="_blank" rel="noopener noreferrer">Discord</a>
+      <a href="https://t.me/RabbiWorld" target="_blank" rel="noopener noreferrer">Telegram</a>
+      <button type="button" data-open-theme>16 тем</button>
+      <a href="https://rabiworld.cdonate.ru/rulesrw" target="_blank" rel="noopener noreferrer">Правила</a>
+    </div>
+  </div>
+</footer>
+</main>
+
+<div id="rw-toast" class="rw-toast" role="status" aria-live="polite"></div>
+
+<style>
+.vg-z{position:fixed;left:0;top:0;bottom:0;width:18px;z-index:59}
+.vg-s{position:fixed;left:12px;top:12px;bottom:12px;width:256px;z-index:60;display:flex;flex-direction:column;padding:16px;border-radius:28px;
+  border:1px solid var(--vg-de600c-71,rgba(222,96,12,.28));background:linear-gradient(180deg,var(--vg-401c08-240,rgba(64,28,8,.94)) 0%,var(--vg-1e0d05-242,rgba(30,13,5,.95)) 50%,var(--vg-0c0603-247,rgba(12,6,3,.97)) 100%);
+  -webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);box-shadow:0 0 44px var(--vg-ff6e0a-41,rgba(255,110,10,.16)),0 24px 64px rgba(0,0,0,.55);
+  transform:translateX(calc(-100% - 28px));opacity:0;pointer-events:none;transition:transform .38s cubic-bezier(.22,1,.36,1) .12s,opacity .25s ease .12s;font-family:"Onest",system-ui,sans-serif}
+.vg-z:hover+.vg-s,.vg-s:hover,.vg-s.open{transform:none;opacity:1;pointer-events:auto;transition-delay:0s}
+.vg-brand{display:block;padding:8px 12px 18px;font-family:"Unbounded","Segoe UI",system-ui,sans-serif;font-size:20px;font-weight:600;text-decoration:none;
+  color:transparent;background:linear-gradient(to right,#fff,var(--vg-ff8533-255,#ff8533));-webkit-background-clip:text;background-clip:text}
+.vg-line{height:1px;background:rgba(255,255,255,.08);margin:0 0 14px}
+.vg-nav{display:flex;flex-direction:column;gap:6px;overflow-y:auto}
+.vg-i{flex-shrink:0;display:flex;align-items:center;gap:12px;height:44px;padding:0 16px;border-radius:18px;border:1px solid transparent;
+  font-size:14px;font-weight:500;white-space:nowrap;text-decoration:none;color:var(--vg-a89a8e-255,#a89a8e);background:transparent;cursor:pointer;font-family:inherit;text-align:left;transition:color .25s,background .25s,border-color .25s}
+.vg-i svg{flex:none}
+.vg-i:hover{color:#fff;background:rgba(255,255,255,.06)}
+.vg-i.on{color:#fff;background:linear-gradient(to right,var(--vg-ac4500-156,#ac45009c),var(--vg-dd600c-58,#dd600c3a));border-color:var(--vg-de600c-58,#de600c3a)}
+.vg-bot{margin-top:auto;padding-top:14px}
+.vg-login{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;height:44px;border-radius:18px;border:1px solid var(--vg-de600c-58,#de600c3a);
+  background:linear-gradient(to right,var(--vg-ac4500-156,#ac45009c),var(--vg-dd600c-58,#dd600c3a));font-size:14px;font-weight:500;color:#fff;text-decoration:none;cursor:pointer;font-family:inherit;transition:transform .25s}
+.vg-login:hover{transform:scale(1.02)}
+.vg-b{position:fixed;left:14px;top:14px;z-index:58;width:44px;height:44px;display:flex;align-items:center;justify-content:center;border-radius:16px;cursor:pointer;
+  border:1px solid var(--vg-de600c-71,rgba(222,96,12,.28));background:var(--vg-1e0d05-178,rgba(30,13,5,.7));color:var(--vg-ffb27a-255,#ffb27a);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);transition:opacity .25s,background .25s}
+.vg-b:hover{background:var(--vg-401c08-217,rgba(64,28,8,.85))}
+.vg-z:hover~.vg-b,.vg-s:hover~.vg-b,.vg-s.open~.vg-b{opacity:0;pointer-events:none}
+
+button.vg-login{font-family:inherit;cursor:pointer}
+.vg-m{position:fixed;inset:0;z-index:70;display:flex;align-items:center;justify-content:center;padding:16px;background:var(--vg-060301-184,rgba(6,3,1,.72));
+  -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s;font-family:"Onest",system-ui,sans-serif}
+.vg-m.show{opacity:1;visibility:visible}
+.vg-card{position:relative;box-sizing:border-box;width:min(480px,100%);max-height:92dvh;overflow-y:auto;padding:28px 28px 30px;border-radius:28px;border:1px solid var(--vg-de600c-71,rgba(222,96,12,.28));
+  background:linear-gradient(180deg,var(--vg-401c08-245,rgba(64,28,8,.96)),var(--vg-1a0c05-250,rgba(26,12,5,.98)) 55%,var(--vg-0c0603-252,rgba(12,6,3,.99)));box-shadow:0 0 60px var(--vg-ff6e0a-46,rgba(255,110,10,.18)),0 30px 80px rgba(0,0,0,.6);
+  transform:translateY(14px) scale(.98);transition:transform .3s cubic-bezier(.22,1,.36,1);color:#fff}
+.vg-m.show .vg-card{transform:none}
+.vg-x{position:absolute;right:14px;top:12px;width:32px;height:32px;display:flex;align-items:center;justify-content:center;border:0;background:none;color:var(--vg-a89a8e-255,#a89a8e);cursor:pointer;border-radius:10px;transition:color .2s,background .2s}
+.vg-x:hover{color:#fff;background:rgba(255,255,255,.07)}
+.vg-tabs{display:grid;grid-template-columns:1fr 1fr;margin-top:18px;padding:4px;border-radius:18px;border:1px solid rgba(255,255,255,.08);background:var(--vg-0a0604-153,rgba(10,6,4,.6))}
+.vg-card .vg-tab,.vg-card .vg-sub{display:flex;align-items:center;justify-content:center;text-align:center;box-sizing:border-box}
+.vg-tab{height:44px;border:1px solid transparent;border-radius:14px;background:none;font-family:inherit;font-size:16px;font-weight:600;color:#8d8176;cursor:pointer;transition:color .25s,background .25s}
+.vg-tab:hover{color:#fff}
+.vg-tab.on{color:#fff;background:linear-gradient(to right,var(--vg-ac4500-156,#ac45009c),var(--vg-dd600c-58,#dd600c3a));border-color:var(--vg-de600c-58,#de600c3a)}
+.vg-h{margin:22px 0 18px;text-align:center;font-family:"Unbounded","Segoe UI",system-ui,sans-serif;font-size:clamp(20px,5vw,28px);font-weight:600;color:transparent;
+  background:linear-gradient(to right,var(--vg-ffb27a-255,#ffb27a),var(--vg-ff8533-255,#ff8533));-webkit-background-clip:text;background-clip:text;overflow-wrap:anywhere}
+.vg-f{display:none;flex-direction:column;gap:14px}
+.vg-f.on{display:flex}
+.vg-fld{position:relative}
+.vg-fld svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);color:#8d8176;pointer-events:none}
+.vg-fld input{width:100%;height:50px;padding:0 16px 0 44px;border-radius:16px;border:1px solid rgba(255,255,255,.08);background:var(--vg-0a0604-178,rgba(10,6,4,.7));
+  font-family:inherit;font-size:16px;color:#fff;outline:none;box-sizing:border-box;transition:border-color .2s,box-shadow .2s}
+.vg-fld input::placeholder{color:#8d8176}
+.vg-fld input:focus{border-color:var(--vg-de600c-255,#de600c);box-shadow:0 0 0 3px var(--vg-de600c-46,rgba(222,96,12,.18))}
+.vg-forgot{align-self:flex-end;margin-top:-2px;font-size:14px;color:#8d8176;text-decoration:none;transition:color .2s}
+.vg-forgot:hover{color:var(--vg-ff8533-255,#ff8533)}
+.vg-err{min-height:18px;font-size:14px;color:#ff8a7a;text-align:center}
+.vg-err.ok{color:var(--vg-ffb27a-255,#ffb27a)}
+.vg-f .vg-err:empty,.vg-m .vg-err:empty{display:none}
+.vg-sub{height:52px;border-radius:16px;border:1px solid var(--vg-de600c-58,#de600c3a);background:linear-gradient(to right,var(--vg-ac4500-156,#ac45009c),var(--vg-dd600c-58,#dd600c3a));font-family:inherit;font-size:18px;font-weight:500;color:#fff;cursor:pointer;transition:transform .25s}
+.vg-sub:hover{transform:scale(1.015)}
+.vg-sub:disabled{opacity:.6;cursor:wait}
+.vg-me{text-decoration:none;cursor:pointer;transition:background .25s,border-color .25s;display:flex;align-items:center;gap:10px;padding:8px 10px;margin-bottom:10px;border-radius:18px;border:1px solid rgba(255,255,255,.08);background:rgba(255,255,255,.04)}
+.vg-me:hover{background:rgba(255,255,255,.08);border-color:var(--vg-de600c-89,rgba(222,96,12,.35))}
+.vg-av{flex:none;width:34px;height:34px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-weight:600;color:#fff;background:linear-gradient(to right,var(--vg-ac4500-156,#ac45009c),var(--vg-dd600c-58,#dd600c3a));border:1px solid var(--vg-de600c-58,#de600c3a);text-transform:uppercase}
+.vg-nm{min-width:0;font-size:14px;font-weight:500;color:#fff;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.vg-out{display:flex;align-items:center;justify-content:center;width:100%;height:40px;border-radius:16px;border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.04);font-family:inherit;font-size:14px;font-weight:500;color:#cfc3b8;cursor:pointer;transition:background .25s,color .25s}
+.vg-out:hover{background:rgba(255,255,255,.08);color:#fff}
+.vg-code-note{font-size:13px;line-height:1.45;color:#c7c7ce;margin:0}
+html[data-theme=white] .vg-code-note,html[data-theme=white] .vg-err.ok{color:#374151}
+@media(max-width:420px){.vg-card{padding:22px 16px}}
+
+.vg-av.img{background-size:cover;background-position:center}
+.rw-profile{margin-top:18px;padding-top:16px;border-top:1px solid rgba(255,255,255,.08)}
+.rw-profile-head{display:flex;align-items:center;gap:14px;margin-bottom:12px}
+.rw-profile-av{width:56px;height:56px;border-radius:18px;font-size:24px}
+.rw-profile-txt{min-width:0}
+.rw-profile-txt b{display:block;font-size:15px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rw-profile-txt small{display:block;font-size:12px;line-height:1.4;color:#c7c7ce}
+.rw-btn-row{display:flex;flex-wrap:wrap;gap:8px}
+.rw-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:44px;padding:0 16px;border-radius:14px;border:1px solid rgba(255,255,255,.1);
+  background:rgba(255,255,255,.06);font-family:inherit;font-size:14px;font-weight:600;color:#fff;cursor:pointer;transition:background .2s,border-color .2s}
+.rw-btn:hover{background:rgba(255,255,255,.12);border-color:var(--vg-de600c-89,rgba(222,96,12,.35))}
+.rw-btn[hidden]{display:none}
+.ap-hide{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
+.ap-f{display:flex;flex-direction:column;gap:14px}
+.ap-f[hidden]{display:none}
+.ap-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.ap-fld{display:flex;flex-direction:column;gap:6px;min-width:0}
+.ap-lab{font-size:13px;font-weight:600;color:#cfc3b8}
+.ap-lab small{font-weight:400;opacity:.7}
+.ap-in{width:100%;box-sizing:border-box;border-radius:16px;border:1px solid rgba(255,255,255,.08);background:var(--vg-0a0604-178,rgba(10,6,4,.7));
+  font-family:inherit;font-size:15px;color:#fff;outline:none;transition:border-color .2s,box-shadow .2s}
+.ap-in:is(input,select){height:46px;padding:0 14px}
+.ap-in:is(textarea){min-height:92px;padding:12px 14px;resize:vertical;line-height:1.45}
+.ap-in::placeholder{color:#8d8176}
+.ap-in:focus{border-color:var(--vg-de600c-255,#de600c);box-shadow:0 0 0 3px var(--vg-de600c-46,rgba(222,96,12,.18))}
+.ap-chips{display:flex;flex-wrap:wrap;gap:8px}
+.ap-chip{position:relative;display:inline-flex;align-items:center;justify-content:center;height:46px;padding:0 20px;border-radius:14px;border:1px solid rgba(255,255,255,.1);
+  background:var(--vg-0a0604-178,rgba(10,6,4,.7));font-size:15px;font-weight:600;color:#cfc3b8;cursor:pointer;user-select:none;transition:color .2s,background .2s,border-color .2s}
+.ap-chip:hover{color:#fff}
+.ap-chip:has(:checked){color:#fff;background:linear-gradient(to right,var(--vg-ac4500-156,#ac45009c),var(--vg-dd600c-58,#dd600c3a));border-color:var(--vg-de600c-58,#de600c3a)}
+.ap-chip:has(:focus-visible){outline:2px dashed var(--vg-de600c-255,#de600c);outline-offset:2px}
+.ap-files{display:flex;flex-wrap:wrap;gap:8px}
+.ap-files:empty{display:none}
+.ap-file{display:inline-flex;align-items:center;gap:8px;max-width:100%;padding:5px 8px 5px 5px;border-radius:12px;border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.04);font-size:12px}
+.ap-file img,.ap-file video{flex:none;width:44px;height:44px;border-radius:8px;object-fit:cover;background:#000}
+.ap-file span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+.ap-file button{flex:none;width:22px;height:22px;display:grid;place-items:center;border:0;border-radius:50%;background:rgba(255,255,255,.14);color:#fff;cursor:pointer;font:bold 14px/1 system-ui,sans-serif}
+.ap-file button:hover{background:rgba(255,255,255,.28)}
+.ap-note{font-size:12px;line-height:1.45;color:#c7c7ce}
+.ap-done{display:none;flex-direction:column;gap:12px;text-align:center}
+.ap-done.show{display:flex}
+.ap-done b{font-size:18px}
+.ap-done p{margin:0;font-size:14px;line-height:1.5;opacity:.85}
+.ap-done[data-mode=sent] :is([data-ap-discord],[data-ap-again]){display:none}
+.ap-done:not([data-mode=sent]) .ap-copy{display:block}
+.ap-copy{display:none;width:100%;box-sizing:border-box;padding:12px 14px;border-radius:16px;border:1px solid rgba(255,255,255,.08);background:var(--vg-0a0604-178,rgba(10,6,4,.7));
+  font-family:inherit;font-size:14px;line-height:1.45;color:#fff;resize:vertical}
+.ap-done-btns{display:flex;flex-direction:column;gap:10px}
+.ap-ghost{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.14)}
+html[data-theme=white] .rw-profile{border-color:#cdd3dc}
+html[data-theme=white] .rw-profile-txt small{color:#505b6b}
+html[data-theme=white] .rw-btn{background:#e8ecf2;border-color:#cdd3dc;color:#1c2534}
+html[data-theme=white] .ap-lab{color:#374151}
+html[data-theme=white] .ap-note{color:#505b6b}
+html[data-theme=white] .ap-in{background:#fff;color:#1a2535;border-color:#afb8c6}
+html[data-theme=white] .ap-chip{background:#f5f7fb;border-color:#cdd3dc;color:#374151}
+html[data-theme=white] .ap-chip:has(:checked){background:#e8ecf2;border-color:#394861;color:#151c27}
+html[data-theme=white] .ap-file{border-color:#cdd3dc;background:#f5f7fb;color:#20242d}
+html[data-theme=white] .ap-file button{background:#cdd3dc;color:#1c2534}
+html[data-theme=white] .ap-copy{background:#fff;color:#1a2535;border-color:#afb8c6}
+html[data-theme=white]:root .vg-sub.ap-ghost{background:#e8ecf2;border-color:#cdd3dc;color:#1c2534}
+@media(max-width:420px){.ap-row{grid-template-columns:1fr}}
+</style>
+
+<div class="vg-z" id="vgz"></div>
+<aside class="vg-s" id="vgs" aria-label="Боковое меню">
+  <a class="vg-brand" href="#top">RabbiWorld</a>
+  <div class="vg-line"></div>
+  <nav class="vg-nav">
+    <a class="vg-i on" href="#top">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+      <span>Главная</span>
+    </a>
+    <a class="vg-i" href="https://rabiworld.cdonate.ru/" target="_blank" rel="noopener noreferrer">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3.6 9h16.8M3.6 15h16.8M12 3a14 14 0 0 0 0 18M12 3a14 14 0 0 1 0 18"/></svg>
+      <span>Сайт сервера</span>
+    </a>
+    <a class="vg-i" href="https://discord.gg/su6PYTrmjQ" target="_blank" rel="noopener noreferrer">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 9a2 2 0 0 1-2 2H6l-4 4V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2z"/><path d="M18 9h2a2 2 0 0 1 2 2v11l-4-4h-6a2 2 0 0 1-2-2v-1"/></svg>
+      <span>Discord</span>
+    </a>
+    <a class="vg-i" href="https://t.me/RabbiWorld" target="_blank" rel="noopener noreferrer">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 4 3 11l6 2 2 6 3-4 5 3zM9 13l12-9"/></svg>
+      <span>Telegram</span>
+    </a>
+    <a class="vg-i" href="https://rabiworld.cdonate.ru/rulesrw" target="_blank" rel="noopener noreferrer">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg>
+      <span>Правила</span>
+    </a>
+    <button type="button" class="vg-i" data-open-apply="media">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 22 7.5 12 13 2 7.5Z" fill="currentColor" fill-opacity=".32"/><path d="M2 7.5V17L12 22.5 22 17V7.5M12 13v9.5M7 10.25v4L2 11.5M17 10.25v4l5-2.75"/></svg>
+      <span>Заявки на Медиа</span>
+    </button>
+    <button type="button" class="vg-i" data-open-apply="tech">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.5a5.5 5.5 0 0 1-5.5-5.5v-3a5.5 5.5 0 0 1 11 0v3a5.5 5.5 0 0 1-5.5 5.5Z"/><path d="M9.3 7.3a2.8 2.8 0 0 1 5.4 0M12 20.5v-11"/><path d="M6.5 11H3M6.5 15H3.5M17.5 11H21M17.5 15h3M8.5 3l1.2 2.4M15.5 3l-1.2 2.4"/></svg>
+      <span>Технический раздел</span>
+    </button>
+    <button type="button" class="vg-i" data-open-theme>
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="13.5" cy="6.5" r=".5" fill="currentColor"/><circle cx="17.5" cy="10.5" r=".5" fill="currentColor"/><circle cx="8.5" cy="7.5" r=".5" fill="currentColor"/><circle cx="6.5" cy="12.5" r=".5" fill="currentColor"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"/></svg>
+      <span>Оформление</span>
+    </button>
+    <button type="button" class="vg-i" data-copy-ip>
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+      <span>Скопировать IP</span>
+    </button>
+  </nav>
+  <div class="vg-bot">
+    <div class="vg-line"></div>
+    <button type="button" class="vg-login" id="vgl">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+      <span>Войти</span>
+    </button>
+  </div>
+</aside>
+
+<button class="vg-b" id="vgb" aria-label="Открыть меню" type="button">
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></svg>
+</button>
+
+<!-- Модальное окно авторизации -->
+<div class="vg-m" id="vgm">
+  <div class="vg-card" role="dialog" aria-modal="true" aria-labelledby="vgh">
+    <button type="button" class="vg-x" id="vgx" aria-label="Закрыть">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+    </button>
+    <div class="vg-tabs">
+      <button type="button" class="vg-tab on" data-t="login">Вход</button>
+      <button type="button" class="vg-tab" data-t="reg">Регистрация</button>
+    </div>
+    <h2 class="vg-h" id="vgh">Вход</h2>
+    <form class="vg-f on" id="vgf-login" novalidate>
+      <div class="vg-fld">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        <input type="text" name="nick" placeholder="Никнейм" autocomplete="username">
+      </div>
+      <div class="vg-fld">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+        <input type="password" name="pass" placeholder="Пароль" autocomplete="current-password">
+      </div>
+      <div class="vg-err" role="status" aria-live="polite"></div>
+      <button type="submit" class="vg-sub">Войти</button>
+    </form>
+    <form class="vg-f" id="vgf-reg" novalidate>
+      <div class="vg-fld">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        <input type="text" name="nick" placeholder="Игровой никнейм" autocomplete="username">
+      </div>
+      <div class="vg-fld">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+        <input type="password" name="pass" placeholder="Пароль" autocomplete="new-password">
+      </div>
+      <div class="vg-fld">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+        <input type="password" name="pass2" placeholder="Подтвердите пароль" autocomplete="new-password">
+      </div>
+      <p class="vg-code-note">Локальный профиль сохраняется в браузере для быстрого доступа к настройке темы и аватарки.</p>
+      <div class="vg-err" role="status" aria-live="polite"></div>
+      <button type="submit" class="vg-sub">Создать профиль</button>
+    </form>
+  </div>
+</div>
+
+<!-- Модальное окно выбора темы (16 цветов) -->
+<div class="vg-m" id="rw-theme-modal">
+  <div class="vg-card" role="dialog" aria-modal="true" aria-labelledby="rw-theme-title">
+    <button type="button" class="vg-x" data-close-modal="rw-theme-modal" aria-label="Закрыть">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+    </button>
+    <h2 class="vg-h" id="rw-theme-title">Оформление сайта</h2>
+    <fieldset id="theme-picker">
+      <legend>Выберите цветовую тему RabbiWorld</legend>
+      <div class="theme-options">
+        <label title="Чёрная"><input type="radio" name="theme" value="black" aria-label="Чёрная"><span style="--sample:#111111"></span></label>
+        <label title="Светлая"><input type="radio" name="theme" value="white" aria-label="Светлая"><span style="--sample:#f5f7fb"></span></label>
+        <label title="Графит"><input type="radio" name="theme" value="slate" aria-label="Графит"><span style="--sample:#5a667a"></span></label>
+        <label title="Шоколад"><input type="radio" name="theme" value="brown" aria-label="Шоколад"><span style="--sample:#8c5a36"></span></label>
+        <label title="Красная"><input type="radio" name="theme" value="red" aria-label="Красная"><span style="--sample:#ef4444"></span></label>
+        <label title="Оранжевая"><input type="radio" name="theme" value="orange" aria-label="Оранжевая" checked><span style="--sample:#ff7a29"></span></label>
+        <label title="Золотая"><input type="radio" name="theme" value="gold" aria-label="Золотая"><span style="--sample:#eab308"></span></label>
+        <label title="Лимонная"><input type="radio" name="theme" value="lemon" aria-label="Лимонная"><span style="--sample:#fde047"></span></label>
+        <label title="Лаймовая"><input type="radio" name="theme" value="lime" aria-label="Лаймовая"><span style="--sample:#84cc16"></span></label>
+        <label title="Зелёная"><input type="radio" name="theme" value="green" aria-label="Зелёная"><span style="--sample:#22c55e"></span></label>
+        <label title="Мятная"><input type="radio" name="theme" value="mint" aria-label="Мятная"><span style="--sample:#2dd4bf"></span></label>
+        <label title="Бирюзовая"><input type="radio" name="theme" value="cyan" aria-label="Бирюзовая"><span style="--sample:#06b6d4"></span></label>
+        <label title="Синяя"><input type="radio" name="theme" value="blue" aria-label="Синяя"><span style="--sample:#3b82f6"></span></label>
+        <label title="Индиго"><input type="radio" name="theme" value="indigo" aria-label="Индиго"><span style="--sample:#6366f1"></span></label>
+        <label title="Фиолетовая"><input type="radio" name="theme" value="purple" aria-label="Фиолетовая"><span style="--sample:#a855f7"></span></label>
+        <label title="Розовая"><input type="radio" name="theme" value="pink" aria-label="Розовая"><span style="--sample:#ec4899"></span></label>
+      </div>
+      <div class="theme-caption">
+        <span>Выбрано: <strong id="theme-name">Оранжевая</strong></span>
+        <small>Сохраняется автоматически</small>
+      </div>
+    </fieldset>
+    <div class="rw-profile">
+      <div class="rw-profile-head">
+        <span class="vg-av rw-profile-av" id="rw-av-preview" aria-hidden="true">Г</span>
+        <div class="rw-profile-txt">
+          <b id="rw-profile-name">Гость</b>
+          <small>Цвет и аватарка сохраняются в этом браузере</small>
+        </div>
+      </div>
+      <div class="rw-btn-row">
+        <label class="rw-btn">Загрузить аватарку<input class="ap-hide" type="file" id="rw-av-input" accept="image/png,image/jpeg,image/webp,image/gif"></label>
+        <button type="button" class="rw-btn" id="rw-av-remove" hidden>Удалить аватарку</button>
+        <button type="button" class="rw-btn" id="rw-profile-login" hidden>Войти</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Модальное окно заявки на Медиа / YouTube -->
+<div class="vg-m" id="rw-apply-media-modal">
+  <div class="vg-card" role="dialog" aria-modal="true" aria-labelledby="rw-apply-media-title">
+    <button type="button" class="vg-x" data-close-modal="rw-apply-media-modal" aria-label="Закрыть">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+    </button>
+    <h2 class="vg-h" id="rw-apply-media-title">Заявка на Медиа / YouTube</h2>
+    <form class="ap-f" novalidate>
+      <div class="ap-row">
+        <label class="ap-fld">
+          <span class="ap-lab">Игровой никнейм</span>
+          <input class="ap-in" type="text" name="nick" maxlength="16" autocomplete="username" placeholder="Steve">
+        </label>
+        <label class="ap-fld">
+          <span class="ap-lab">Ваш Discord</span>
+          <input class="ap-in" type="text" name="discord" maxlength="37" placeholder="username">
+        </label>
+      </div>
+      <div class="ap-fld">
+        <span class="ap-lab">Платформа</span>
+        <div class="ap-chips">
+          <label class="ap-chip"><input class="ap-hide" type="checkbox" name="platform" value="YouTube">YouTube</label>
+          <label class="ap-chip"><input class="ap-hide" type="checkbox" name="platform" value="TikTok">TikTok</label>
+        </div>
+      </div>
+      <div class="ap-row">
+        <label class="ap-fld">
+          <span class="ap-lab">Ссылка на канал</span>
+          <input class="ap-in" type="url" name="link" maxlength="200" placeholder="https://youtube.com/@channel">
+        </label>
+        <label class="ap-fld">
+          <span class="ap-lab">Подписчики <small>необязательно</small></span>
+          <input class="ap-in" type="number" name="subs" min="0" max="100000000" inputmode="numeric" placeholder="1200">
+        </label>
+      </div>
+      <label class="ap-fld">
+        <span class="ap-lab">Какое видео хотите снять о RabbiWorld?</span>
+        <textarea class="ap-in" name="about" rows="4" maxlength="1000" placeholder="Например: обзор выживания, ивента или первых часов на сервере"></textarea>
+      </label>
+      <div class="vg-err" role="status" aria-live="polite"></div>
+      <button type="submit" class="vg-sub">Подать заявку</button>
+    </form>
+    <div class="ap-done">
+      <b class="ap-done-title"></b>
+      <p class="ap-done-text"></p>
+      <textarea class="ap-copy" readonly rows="7" aria-label="Текст заявки"></textarea>
+      <div class="ap-done-btns">
+        <a class="vg-sub" style="text-decoration:none" href="https://discord.gg/su6PYTrmjQ" target="_blank" rel="noopener noreferrer" data-ap-discord>Открыть Discord</a>
+        <button type="button" class="vg-sub ap-ghost" data-ap-again>Скопировать ещё раз</button>
+        <button type="button" class="vg-sub" data-close-modal="rw-apply-media-modal">Готово</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Модальное окно технического раздела -->
+<div class="vg-m" id="rw-apply-tech-modal">
+  <div class="vg-card" role="dialog" aria-modal="true" aria-labelledby="rw-apply-tech-title">
+    <button type="button" class="vg-x" data-close-modal="rw-apply-tech-modal" aria-label="Закрыть">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+    </button>
+    <h2 class="vg-h" id="rw-apply-tech-title">Технический раздел</h2>
+    <form class="ap-f" novalidate>
+      <div class="ap-row">
+        <label class="ap-fld">
+          <span class="ap-lab">Игровой никнейм</span>
+          <input class="ap-in" type="text" name="nick" maxlength="16" autocomplete="username" placeholder="Steve">
+        </label>
+        <label class="ap-fld">
+          <span class="ap-lab">Ваш Discord</span>
+          <input class="ap-in" type="text" name="discord" maxlength="37" placeholder="username">
+        </label>
+      </div>
+      <label class="ap-fld">
+        <span class="ap-lab">Тип проблемы</span>
+        <select class="ap-in" name="kind">
+          <option value="" selected disabled>Выберите тип</option>
+          <option>Баг или ошибка</option>
+          <option>Дюп или эксплойт</option>
+          <option>Лаги и производительность</option>
+          <option>Другое</option>
+        </select>
+      </label>
+      <label class="ap-fld">
+        <span class="ap-lab">Что за ошибка?</span>
+        <textarea class="ap-in" name="what" rows="3" maxlength="1000" placeholder="Что произошло и где: на сервере, на сайте или в лаунчере"></textarea>
+      </label>
+      <label class="ap-fld">
+        <span class="ap-lab">Как её повторить?</span>
+        <textarea class="ap-in" name="steps" rows="4" maxlength="1000" placeholder="Опишите шаги по порядку: что сделали и что увидели"></textarea>
+      </label>
+      <div class="ap-fld">
+        <span class="ap-lab">Скриншот или видео</span>
+        <div class="ap-files" data-files></div>
+        <div class="rw-btn-row">
+          <label class="rw-btn">Прикрепить файл<input class="ap-hide" type="file" accept="image/*,video/*" multiple data-file-input></label>
+        </div>
+        <small class="ap-note">До 3 файлов, каждый до 8 МБ. Скриншот можно вставить прямо сюда из буфера обмена — Ctrl+V.</small>
+      </div>
+      <div class="vg-err" role="status" aria-live="polite"></div>
+      <button type="submit" class="vg-sub">Отправить</button>
+    </form>
+    <div class="ap-done">
+      <b class="ap-done-title"></b>
+      <p class="ap-done-text"></p>
+      <textarea class="ap-copy" readonly rows="7" aria-label="Текст сообщения"></textarea>
+      <div class="ap-done-btns">
+        <a class="vg-sub" style="text-decoration:none" href="https://discord.gg/su6PYTrmjQ" target="_blank" rel="noopener noreferrer" data-ap-discord>Открыть Discord</a>
+        <button type="button" class="vg-sub ap-ghost" data-ap-again>Скопировать ещё раз</button>
+        <button type="button" class="vg-sub" data-close-modal="rw-apply-tech-modal">Готово</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  const s = document.getElementById('vgs');
+  const b = document.getElementById('vgb');
+  const authModal = document.getElementById('vgm');
+  const themeModal = document.getElementById('rw-theme-modal');
+  const mediaModal = document.getElementById('rw-apply-media-modal');
+  const techModal = document.getElementById('rw-apply-tech-modal');
+  const modals = [authModal, themeModal, mediaModal, techModal];
+
+  b.addEventListener('click', e => {
+    e.stopPropagation();
+    s.classList.toggle('open');
+  });
+  document.addEventListener('click', e => {
+    if (!s.contains(e.target) && !b.contains(e.target)) s.classList.remove('open');
+  });
+
+  function closeAll() {
+    modals.forEach(m => m.classList.remove('show'));
+  }
+  function openModal(m) {
+    s.classList.remove('open');
+    closeAll();
+    m.classList.add('show');
+  }
+
+  document.getElementById('vgx').addEventListener('click', closeAll);
+  modals.forEach(m => m.addEventListener('mousedown', e => { if (e.target === m) closeAll(); }));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeAll(); });
+
+  document.querySelectorAll('[data-close-modal]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const target = document.getElementById(btn.dataset.closeModal);
+      if (target) target.classList.remove('show');
+    });
+  });
+
+  document.querySelectorAll('[data-open-theme]').forEach(el => {
+    el.addEventListener('click', e => {
+      e.preventDefault();
+      window.rwTheme();
+      openModal(themeModal);
+    });
+  });
+
+  // Инициализация 16 тем
+  const picker = document.getElementById('theme-picker');
+  const statusText = picker.querySelector('small');
+  function syncThemeName() {
+    const current = window.rwTheme();
+    const radio = picker.querySelector('[value="' + current + '"]');
+    if (radio) {
+      radio.checked = true;
+      document.getElementById('theme-name').textContent = radio.getAttribute('aria-label');
+    }
+  }
+  syncThemeName();
+  picker.addEventListener('change', e => {
+    const choice = e.target.value;
+    window.rwTheme(choice);
+    syncThemeName();
+    statusText.textContent = 'Сохранено на всём сайте';
+  });
+
+  // Безопасный доступ к localStorage (в режиме приватного просмотра он бывает недоступен)
+  const ls = {
+    get(k) { try { return localStorage.getItem(k); } catch { return null; } },
+    set(k, v) { try { localStorage.setItem(k, v); return true; } catch { return false; } },
+    del(k) { try { localStorage.removeItem(k); } catch {} }
+  };
+
+  // Аватарка профиля: обрезается до квадрата 128×128 и хранится в браузере рядом с ником.
+  // Описана до renderProfile, потому что вызывается при её первом запуске.
+  const AV_SIZE = 128, AV_MAX_MB = 5;
+  const avInput = document.getElementById('rw-av-input');
+  const avRemove = document.getElementById('rw-av-remove');
+  const avPreview = document.getElementById('rw-av-preview');
+  const avName = document.getElementById('rw-profile-name');
+  const avLogin = document.getElementById('rw-profile-login');
+  let avatar = ls.get('rw.avatar') || '';
+
+  function paintAvatar(el, letter) {
+    el.textContent = avatar ? '' : letter;
+    el.classList.toggle('img', !!avatar);
+    el.style.backgroundImage = avatar ? 'url("' + avatar + '")' : '';
+  }
+
+  function syncProfile() {
+    const user = ls.get('rw.user') || 'Гость';
+    paintAvatar(avPreview, user.charAt(0));
+    avName.textContent = user;
+    const chip = document.querySelector('.vg-bot .vg-av');
+    if (chip) paintAvatar(chip, user.charAt(0));
+    avRemove.hidden = !avatar;
+    avLogin.hidden = user !== 'Гость';
+  }
+
+  function shrinkAvatar(file) {
+    return new Promise((resolve, reject) => {
+      const url = URL.createObjectURL(file);
+      const img = new Image();
+      img.onload = () => {
+        const side = Math.min(img.naturalWidth, img.naturalHeight);
+        const canvas = document.createElement('canvas');
+        canvas.width = canvas.height = AV_SIZE;
+        canvas.getContext('2d').drawImage(img, (img.naturalWidth - side) / 2, (img.naturalHeight - side) / 2, side, side, 0, 0, AV_SIZE, AV_SIZE);
+        URL.revokeObjectURL(url);
+        const data = canvas.toDataURL('image/webp', 0.85);
+        if (data.length > 100) resolve(data); else reject(new Error());
+      };
+      img.onerror = () => { URL.revokeObjectURL(url); reject(new Error()); };
+      img.src = url;
+    });
+  }
+
+  avInput.addEventListener('change', async () => {
+    const file = avInput.files[0];
+    avInput.value = '';
+    if (!file) return;
+    if (!file.type.startsWith('image/')) return window.rwToast('Аватарка должна быть картинкой');
+    if (file.size > AV_MAX_MB * 1024 * 1024) return window.rwToast('Картинка слишком большая — максимум ' + AV_MAX_MB + ' МБ');
+    try {
+      const next = await shrinkAvatar(file);
+      if (!ls.set('rw.avatar', next)) return window.rwToast('Не удалось сохранить аватарку');
+      avatar = next;
+      syncProfile();
+      window.rwToast('Аватарка обновлена');
+    } catch {
+      window.rwToast('Не удалось прочитать картинку');
+    }
+  });
+
+  avRemove.addEventListener('click', () => {
+    avatar = '';
+    ls.del('rw.avatar');
+    syncProfile();
+    window.rwToast('Аватарка удалена');
+  });
+
+  avLogin.addEventListener('click', () => {
+    switchTab('login');
+    openModal(authModal);
+    setTimeout(() => forms.login.nick.focus(), 120);
+  });
+
+  syncProfile();
+
+  // Локальный профиль / авторизация (с поддержкой API при наличии бэкенда)
+  const h = document.getElementById('vgh');
+  const tabs = authModal.querySelectorAll('.vg-tab');
+  const forms = {
+    login: document.getElementById('vgf-login'),
+    reg: document.getElementById('vgf-reg')
+  };
+  const titles = { login: 'Вход', reg: 'Регистрация' };
+
+  function switchTab(t) {
+    tabs.forEach(btn => btn.classList.toggle('on', btn.dataset.t === t));
+    Object.keys(forms).forEach(k => forms[k].classList.toggle('on', k === t));
+    h.textContent = titles[t];
+    authModal.querySelectorAll('.vg-err').forEach(el => { el.textContent = ''; el.classList.remove('ok'); });
+  }
+  tabs.forEach(btn => btn.addEventListener('click', () => switchTab(btn.dataset.t)));
+
+  function msg(form, text, ok) {
+    const err = form.querySelector('.vg-err');
+    err.textContent = text;
+    err.classList.toggle('ok', !!ok);
+  }
+
+  function renderProfile(user) {
+    const bot = document.querySelector('.vg-bot');
+    const loginBtn = document.getElementById('vgl');
+    if (!bot) return;
+    if (!user) {
+      if (loginBtn) loginBtn.style.display = '';
+      bot.querySelectorAll('.vg-me, .vg-out').forEach(el => el.remove());
+      syncProfile();
+      return;
+    }
+    if (loginBtn) loginBtn.style.display = 'none';
+    bot.querySelectorAll('.vg-me, .vg-out').forEach(el => el.remove());
+    const me = document.createElement('button');
+    me.type = 'button';
+    me.className = 'vg-me';
+    me.style.width = '100%';
+    me.style.fontFamily = 'inherit';
+    me.title = 'Профиль и оформление сайта';
+    me.innerHTML = '<span class="vg-av"></span><span class="vg-nm"></span>';
+    paintAvatar(me.querySelector('.vg-av'), user.charAt(0));
+    me.querySelector('.vg-nm').textContent = user;
+    me.onclick = () => { window.rwTheme(); openModal(themeModal); };
+
+    const out = document.createElement('button');
+    out.type = 'button';
+    out.className = 'vg-out';
+    out.textContent = 'Выйти';
+    out.onclick = () => {
+      try { localStorage.removeItem('rw.user'); } catch {}
+      fetch('/api/logout', { method: 'POST' }).catch(() => {});
+      renderProfile(null);
+      window.rwToast('Вы вышли из профиля');
+    };
+    bot.prepend(me);
+    bot.appendChild(out);
+    syncProfile();
+  }
+
+  try {
+    const saved = localStorage.getItem('rw.user');
+    if (saved) renderProfile(saved);
+  } catch {}
+
+  document.getElementById('vgl').addEventListener('click', e => {
+    e.stopPropagation();
+    switchTab('login');
+    openModal(authModal);
+    setTimeout(() => forms.login.nick.focus(), 120);
+  });
+
+  forms.login.addEventListener('submit', async e => {
+    e.preventDefault();
+    const nick = forms.login.nick.value.trim();
+    const pass = forms.login.pass.value;
+    if (!/^[A-Za-z0-9_]{3,16}$/.test(nick)) return msg(forms.login, 'Ник: от 3 до 16 латинских букв, цифр или _.');
+    if (pass.length < 4) return msg(forms.login, 'Введите пароль (минимум 4 символа).');
+    try { localStorage.setItem('rw.user', nick); } catch {}
+    renderProfile(nick);
+    closeAll();
+    window.rwToast('Добро пожаловать, ' + nick + '!');
+  });
+
+  forms.reg.addEventListener('submit', async e => {
+    e.preventDefault();
+    const nick = forms.reg.nick.value.trim();
+    const pass = forms.reg.pass.value;
+    const pass2 = forms.reg.pass2.value;
+    if (!/^[A-Za-z0-9_]{3,16}$/.test(nick)) return msg(forms.reg, 'Ник: от 3 до 16 латинских букв, цифр или _.');
+    if (pass.length < 6 || pass.length > 128) return msg(forms.reg, 'Пароль должен содержать от 6 до 128 символов.');
+    if (pass !== pass2) return msg(forms.reg, 'Пароли не совпадают.');
+    try { localStorage.setItem('rw.user', nick); } catch {}
+    renderProfile(nick);
+    closeAll();
+    window.rwToast('Профиль ' + nick + ' создан!');
+  });
+
+  // Заявки: Медиа / YouTube и технический раздел.
+  // Вставьте сюда URL вебхуков Discord (Настройки сервера → Интеграции → Вебхуки → Добавить вебхук → Копировать URL вебхука),
+  // и заявки будут приходить в ваш Discord автоматически.
+  // Пока URL не указан, заявка копируется в буфер обмена, чтобы отправить её в Discord вручную.
+  const RW_WEBHOOKS = { media: '', tech: '' };
+  const MAX_FILES = 3, FILE_MAX_MB = 8;
+  const NICK_RE = /^[A-Za-z0-9_]{3,16}$/;
+  const DISCORD_RE = /^[A-Za-z0-9_.]{2,32}(#\d{4})?$/;
+  let techFiles = [];
+  const cut = (s, n) => String(s).slice(0, n);
+  const isUrl = s => { try { return /^https?:$/.test(new URL(s).protocol); } catch { return false; } };
+
+  // Общие поля обеих форм: ник и Discord для связи
+  function readContacts(form) {
+    const nick = form.nick.value.trim();
+    const discord = form.discord.value.trim().replace(/^@/, '');
+    if (!NICK_RE.test(nick)) return { error: 'Ник: от 3 до 16 латинских букв, цифр или _.' };
+    if (!DISCORD_RE.test(discord)) return { error: 'Укажите ваш Discord: 2–32 символа, латинские буквы, цифры, _ и .' };
+    return { nick, discord };
+  }
+
+  const APPLY = {
+    media: {
+      modal: mediaModal,
+      emoji: '🎬', title: 'Заявка на Медиа / YouTube', color: 0xff8533,
+      done: {
+        sent: ['Заявка отправлена!', 'Администрация рассмотрит её и свяжется с вами в Discord.'],
+        copied: ['Заявка скопирована в буфер обмена', 'Откройте Discord RabbiWorld, вставьте заявку (Ctrl+V) в канал для заявок и отправьте.'],
+        manual: ['Заявка готова', 'Не удалось скопировать автоматически. Выделите текст ниже, скопируйте и отправьте его в Discord RabbiWorld.']
+      },
+      read(form) {
+        const d = readContacts(form);
+        if (d.error) return d;
+        const platforms = [...form.querySelectorAll('[name=platform]:checked')].map(el => el.value);
+        if (!platforms.length) return { error: 'Выберите платформу: YouTube, TikTok или обе.' };
+        const link = form.link.value.trim();
+        if (!isUrl(link)) return { error: 'Укажите корректную ссылку на канал, например https://youtube.com/@channel' };
+        const subsRaw = form.subs.value.trim();
+        const subs = Number(subsRaw);
+        if (subsRaw && !(Number.isInteger(subs) && subs >= 0)) return { error: 'Подписчики: укажите целое число или оставьте поле пустым.' };
+        const about = form.about.value.trim();
+        if (about.length < 10) return { error: 'Расскажите о видео хотя бы пару предложений.' };
+        return {
+          nick: d.nick,
+          discord: d.discord,
+          rows: [['Платформа', platforms.join(', ')], ['Канал', link], ['Подписчики', subsRaw ? String(subs) : 'не указано'], ['О видео', about]]
+        };
+      }
+    },
+    tech: {
+      modal: techModal,
+      emoji: '🐞', title: 'Сообщение об ошибке', color: 0x65cafa,
+      done: {
+        sent: ['Сообщение отправлено!', 'Спасибо! Администрация изучит отчёт и при необходимости свяжется с вами в Discord.'],
+        copied: ['Сообщение скопировано в буфер обмена', 'Откройте Discord RabbiWorld, вставьте отчёт (Ctrl+V) в технический раздел и прикрепите скриншот или видео вручную.'],
+        manual: ['Сообщение готово', 'Не удалось скопировать автоматически. Выделите текст ниже, скопируйте и отправьте его в Discord RabbiWorld, прикрепив скриншот или видео.']
+      },
+      read(form) {
+        const d = readContacts(form);
+        if (d.error) return d;
+        const kind = form.kind.value;
+        if (!kind) return { error: 'Выберите тип проблемы.' };
+        const what = form.what.value.trim();
+        const steps = form.steps.value.trim();
+        if (what.length < 10 || steps.length < 10) return { error: 'Опишите ошибку и шаги, как её повторить, — хотя бы по 10 символов.' };
+        return {
+          nick: d.nick,
+          discord: d.discord,
+          rows: [['Тип', kind], ['Что за ошибка', what], ['Как повторить', steps], ['Файлы', techFiles.length ? techFiles.map(f => f.file.name).join(', ') : 'не приложены']]
+        };
+      }
+    }
+  };
+
+  Object.keys(APPLY).forEach(type => {
+    const cfg = APPLY[type];
+    cfg.form = cfg.modal.querySelector('.ap-f');
+    const done = cfg.modal.querySelector('.ap-done');
+    const submitBtn = cfg.form.querySelector('[type=submit]');
+
+    cfg.form.addEventListener('submit', async e => {
+      e.preventDefault();
+      const d = cfg.read(cfg.form);
+      if (d.error) return msg(cfg.form, d.error);
+      submitBtn.disabled = true;
+      msg(cfg.form, 'Отправляем…', true);
+      try {
+        const out = await deliver(type, cfg, d);
+        const [title, note] = cfg.done[out.mode];
+        done.dataset.mode = out.mode;
+        done.querySelector('.ap-done-title').textContent = title;
+        done.querySelector('.ap-done-text').textContent = note;
+        done.querySelector('.ap-copy').value = out.text;
+        msg(cfg.form, '');
+        cfg.form.hidden = true;
+        done.classList.add('show');
+        if (out.mode === 'sent') {
+          cfg.form.reset();
+          if (type === 'tech') clearFiles();
+          window.rwToast('Отправлено');
+        } else if (out.mode === 'copied') {
+          window.rwToast('Скопировано — вставьте в Discord');
+        }
+      } catch (err) {
+        msg(cfg.form, 'Не удалось отправить (' + err.message + '). Попробуйте ещё раз или напишите в Discord.');
+      } finally {
+        submitBtn.disabled = false;
+      }
+    });
+
+    done.querySelector('[data-ap-again]').addEventListener('click', async () => {
+      const ok = await window.rwCopy(done.querySelector('.ap-copy').value);
+      window.rwToast(ok ? 'Скопировано' : 'Не удалось скопировать — выделите текст выше');
+    });
+  });
+
+  // Вложения технического раздела: скриншоты и видео
+  const techForm = APPLY.tech.form;
+  const fileBox = techForm.querySelector('[data-files]');
+  const filePick = techForm.querySelector('[data-file-input]');
+
+  function renderFiles() {
+    fileBox.innerHTML = '';
+    techFiles.forEach((f, i) => {
+      const chip = document.createElement('span');
+      chip.className = 'ap-file';
+      const media = document.createElement(f.file.type.startsWith('video/') ? 'video' : 'img');
+      media.src = f.url;
+      media.muted = true;
+      const name = document.createElement('span');
+      name.textContent = f.file.name;
+      const del = document.createElement('button');
+      del.type = 'button';
+      del.textContent = '×';
+      del.setAttribute('aria-label', 'Убрать файл');
+      del.addEventListener('click', () => {
+        URL.revokeObjectURL(f.url);
+        techFiles.splice(i, 1);
+        renderFiles();
+      });
+      chip.append(media, name, del);
+      fileBox.appendChild(chip);
+    });
+    filePick.disabled = techFiles.length >= MAX_FILES;
+  }
+
+  function addFiles(list) {
+    for (const file of list) {
+      if (techFiles.length >= MAX_FILES) { window.rwToast('Можно прикрепить не больше ' + MAX_FILES + ' файлов'); break; }
+      if (!/^(image|video)\//.test(file.type)) { window.rwToast('Можно прикрепить только скриншот или видео'); continue; }
+      if (file.size > FILE_MAX_MB * 1024 * 1024) { window.rwToast('Файл больше ' + FILE_MAX_MB + ' МБ: ' + cut(file.name, 30)); continue; }
+      techFiles.push({ file, url: URL.createObjectURL(file) });
+    }
+    renderFiles();
+  }
+
+  function clearFiles() {
+    techFiles.forEach(f => URL.revokeObjectURL(f.url));
+    techFiles = [];
+    renderFiles();
+  }
+
+  filePick.addEventListener('change', () => { addFiles(filePick.files); filePick.value = ''; });
+  // Скриншот можно просто вставить из буфера обмена (Ctrl+V), пока открыта форма
+  document.addEventListener('paste', e => {
+    if (!techModal.classList.contains('show')) return;
+    const pasted = [...(e.clipboardData && e.clipboardData.files || [])];
+    if (!pasted.length) return;
+    e.preventDefault();
+    addFiles(pasted);
+  });
+
+  // Собирает заявку и отправляет её в Discord через вебхук; если вебхук не настроен или не ответил — копирует текст
+  async function deliver(type, cfg, d) {
+    const rows = [['Игровой никнейм', d.nick], ['Discord', d.discord], ...d.rows];
+    const text = cfg.emoji + ' ' + cfg.title + ' — RabbiWorld\n' + rows.map(([k, v]) => k + ': ' + v).join('\n');
+    const manual = async () => ({ mode: (await window.rwCopy(text)) ? 'copied' : 'manual', text });
+    const hook = RW_WEBHOOKS[type];
+    if (!hook) return manual();
+
+    const payload = {
+      embeds: [{
+        title: cfg.title,
+        color: cfg.color,
+        fields: rows.map(([k, v]) => ({ name: k, value: cut(v, 1000) })),
+        footer: { text: 'Сайт RabbiWorld' },
+        timestamp: new Date().toISOString()
+      }],
+      allowed_mentions: { parse: [] }
+    };
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => ctrl.abort(), 25000);
+    try {
+      let res;
+      if (type === 'tech' && techFiles.length) {
+        const body = new FormData();
+        techFiles.forEach((f, i) => body.append('files[' + i + ']', f.file, f.file.name));
+        body.append('payload_json', JSON.stringify(payload));
+        res = await fetch(hook, { method: 'POST', body, signal: ctrl.signal });
+      } else {
+        res = await fetch(hook, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload),
+          signal: ctrl.signal
+        });
+      }
+      if (!res.ok) throw new Error('Discord ответил ' + res.status);
+      return { mode: 'sent', text };
+    } catch (err) {
+      console.warn('RabbiWorld: вебхук недоступен —', err.message);
+      return manual();
+    } finally {
+      clearTimeout(timer);
+    }
+  }
+
+  function openApply(type) {
+    const cfg = APPLY[type];
+    cfg.modal.querySelector('.ap-done').classList.remove('show');
+    cfg.form.hidden = false;
+    msg(cfg.form, '');
+    if (!cfg.form.nick.value) cfg.form.nick.value = ls.get('rw.user') || '';
+    openModal(cfg.modal);
+  }
+
+  document.querySelectorAll('[data-open-apply]').forEach(el => {
+    el.addEventListener('click', e => {
+      e.preventDefault();
+      openApply(el.dataset.openApply);
+    });
+  });
+})();
+</script>
+</body>
+</html>
